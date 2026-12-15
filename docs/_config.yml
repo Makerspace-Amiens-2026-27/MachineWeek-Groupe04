@@ -45,3 +45,5 @@ callouts:
   warning:
     title: Attention
     color: red
+
+color_scheme: dark 

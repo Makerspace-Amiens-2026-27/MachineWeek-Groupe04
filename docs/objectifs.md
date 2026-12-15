@@ -6,20 +6,26 @@ title: Objectifs du projet
 
 # Objectifs du projet
 
-{: .a_supprimer }
-> Cette page pose le besoin **avant** toute solution technique : on y dit *quoi*
-> faire, pas *comment*. Répondez aux questions de chaque section, puis supprimez-les.
-> Voir [Définir son besoin et son cahier des charges](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/definir-son-besoin/).
+## Le projet
 
-## Contexte
+Une fraiseuse CNC est un **portique XYZ piloté en G-code** : trois axes motorisés amènent un outil à une position précise. Remplacer la fraise par un autre outil permet de lui confier une tout autre tâche.
 
-{: .a_modifier }
-> D'où vient le projet ? Qui l'a demandé ? Dans quel cadre (cours, concours, commande) ?
+Pendant la **Machine Week**, notre équipe :
 
-## Problème et public cible
+1. prend en main une fraiseuse **VEVOR 3018**, apprend à la régler et à la piloter ;
+2. valide cette maîtrise en **fraisant une pièce en mousse** ;
+3. **détourne la machine vers une autre application** : un outil monté sur l'axe Z, commandé depuis le G-code, et un programme Python qui génère ce G-code.
 
-{: .a_modifier }
-> Quel problème cherchez-vous à résoudre ? Pour qui ? Dans quelles conditions d'utilisation ?
+
+## Planning
+
+nous avons établi ce planning:
+
+| Lundi | Mardi | Mercredi | Jeudi | Vendredi |
+|-------|-------|----------|-------|----------|
+| - Positionnement : CAO et impression 3D<br>- Positionnement : découpe laser | - Mettre la machine en service<br>- Fabriquer le porte-feutre<br>- Écrire son premier G-code<br>- Poser le zéro pièce et tracer au feutre | - Choisir son sujet<br>- Rédiger le cahier des charges<br>- Esquisser l'outil et se répartir le travail | - Monter l'outil sur la machine<br>- Essayer étape par étape<br>- Préparer la démonstration | - Faire la démonstration<br>- Finir le dépôt et ranger |
+| - Positionnement : découpe laser<br>- Former l'équipe et répartir les rôles<br>- Créer son repo depuis le template<br>- Publier son site avec GitHub Pages<br>- Syntaxe Markdown<br>- Installation de VSCode<br>- Git et GitHub avec VSCode<br>- Tenir un journal de bord<br>- Auditer la machine | - Dessiner la pièce à fraiser<br>- Préparer le G-code avec Kiri:Moto<br>- Fraiser la pièce en mousse | - Dessiner et fabriquer l'outil<br>- Préparer la commande de l'outil<br>- Écrire le programme Python<br>- Essayer le programme au feutre | | |
+
 
 ## Cahier des charges
 

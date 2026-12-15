@@ -4,13 +4,6 @@ nav_order: 3
 title: Équipe et rôles
 ---
 
-# Équipe et rôles
-
-{: .a_supprimer }
-> Présentez l'équipe et la répartition des rôles, décidée **dès le début** du projet.
-> Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable
-> s'assure que sa partie avance, le backup peut prendre le relais en cas d'absence.
-> Voir [Constituer et organiser son équipe](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/constituer-organiser-equipe/).
 
 ## Membres
 
@@ -19,7 +12,7 @@ title: Équipe et rôles
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Léandre Lefebvre |  | [@Lelandre1](https://github.com/pseudo) |
 | Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
 
 ## Rôles
@@ -35,18 +28,12 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Victorien | Arthur | Conception, impression, assemblage |
+| Électronique | Louis | Ethan | Schéma, câblage, PCB |
+| Logiciel / firmware | Ethan | Léandre | Code embarqué, tests logiciels |
+| Coordination documentation | Léandre | Louis | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Arthur | Victorien | Suivi des délais, animation des réunions |
 
-## Fonctionnement
-
-{: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
-> Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
-> partie concernée, arbitrage par l'encadrant) ?
 
 ### Suivi des tâches (optionnel)
 
