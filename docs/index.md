@@ -1,43 +1,26 @@
 ---
+title: Accueil
 layout: home
 nav_order: 1
-title: Accueil
-permalink: /
 ---
 
+# Accueil
 
-[Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
+Documentation du projet de l'équipe Groupe 04, réalisé pendant la **Machine Week** du MakerSpace d'Amiens.
 
-{: .a_modifier }
-> Remplacez le lien du bouton « Onshape » par le lien de partage de votre document.
-> Le bouton « repo GitHub » utilise l'adresse renseignée dans `docs/_config.yml`.
+## Présentation
 
-## Le projet en 3D
+Nous avons transformé une fraiseuse **VEVOR 3018** en machine de rangement. La fraise est remplacée par une **ventouse** reliée à une pompe à vide : la machine prend **10 jetons numérotés** sur une grille de départ et les place dans leur case sur une grille d'arrivée, du n°1 au n°10.
 
-{% include model3d.html src="assets/models/Otto.glb" alt="Modèle 3D du robot Otto" %}
+Le G-code de la tâche est généré par un programme **Python**.
 
-{: .a_modifier }
-> Exportez votre assemblage au format **GLB** (glTF binaire) depuis Onshape
-> (clic droit sur l'onglet de l'assemblage > Exporter), placez-le dans `docs/assets/models/`,
-> remplacez `Otto.glb` ci-dessus par le nom de votre fichier, puis supprimez `Otto.glb`.
-> Gardez le fichier sous **25 Mo**.
+## Documentation
 
-## Poster
-
-![Poster du projet](assets/images/poster.jpg)
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/poster.jpg` par votre poster (image de moins de **2 Mo**).
-
-## Vidéo
-
-<video src="assets/images/intro_amiens.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
-> - 1 min 30 au format vertical ;
-> - présentation du projet, fonctionnement, vues du prototype, conclusion ;
-> - moins de **25 Mo** (exportez en 720p, par exemple avec HandBrake).
->
-> Voir [Créer le poster et la vidéo de présentation](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/poster-video-presentation/).
+| Section | Contenu |
+|---------|---------|
+| [Cahier des charges](conception/cahier-des-charges/) | Exigences et critère de réussite |
+| [Électronique](conception/electronique/) | Câblage et alimentation |
+| [Firmware](conception/firmware/) | Version GRBL et réglages |
+| [Mécanique](conception/mecanique/) | Axes et transmission |
+| [Software](conception/software/) | Programme Python et G-code |
+| [Journal de bord](journal/) | Suivi jour par jour |
