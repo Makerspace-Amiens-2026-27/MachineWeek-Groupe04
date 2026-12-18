@@ -80,3 +80,170 @@ Après cela nous avons vérifiés tous les critères du cahier des charges.
 
 
 Détail dans le [guide de fabrication]({{ '/fabrication/etape-4.html' | relative_url }}).
+
+## Code de retour des jetons
+
+Pour pouvoir refaire un essai sans replacer les jetons à la main, nous avons ajouté un second programme qui **reprend chaque jeton dans sa case d'arrivée et le remet à sa place de départ**.
+
+### Demande faite à Copilot
+
+Nous avons poursuivi la même conversation que pour le premier code, afin que Copilot garde toutes les informations du plateau (dimensions, positions des cases, diamètre des jetons et de la ventouse).
+
+> « Peux-tu faire le code pour que la machine reprenne chaque jeton et le remette à sa place. »
+
+Le premier code généré commandait la pompe avec `M8` (marche) et `M9` (arrêt), comme le premier programme avant notre modification. Nous avons donc précisé :
+
+> « L'activation de la pompe se fait par la commande M3 S1000, et la désactivation par M5. »
+
+Copilot a alors fourni le code corrigé, que nous avons utilisé tel quel.
+
+### Déplacements obtenus
+
+Le retour est le trajet inverse de l'aller : la case de dépose devient la case de prise, et inversement.
+
+| Jeton | Prise (X, Y en mm) | Dépose (X, Y en mm) |
+|-------|--------------------|---------------------|
+| 1 | 150, 20 | 66, 154 |
+| 2 | 234, 20 | 108, 154 |
+| 3 | 66, 20 | 150, 154 |
+| 4 | 108, 62 | 192, 154 |
+| 5 | 192, 62 | 234, 154 |
+| 6 | 66, 62 | 66, 112 |
+| 7 | 108, 20 | 108, 112 |
+| 8 | 192, 20 | 150, 112 |
+| 9 | 150, 62 | 192, 112 |
+| 10 | 234, 62 | 234, 112 |
+
+La séquence de chaque jeton est la même que pour l'aller : descendre, aspirer (`M3 S1000`), attendre 1 s, remonter, aller à la case de dépose, descendre, lâcher (`M5`), attendre 1 s, remonter.
+
+### Code utilisé
+
+<details>
+<summary>Voir le code de retour complet</summary>
+
+```gcode
+(RETOUR DES 10 JETONS)
+(VEVOR 3018 - GRBL)
+G21
+G90
+G17
+G94
+M5
+G0 Z10
+(JETON 1)
+G0 X150 Y20
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X66 Y154
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 2)
+G0 X234 Y20
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X108 Y154
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 3)
+G0 X66 Y20
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X150 Y154
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 4)
+G0 X108 Y62
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X192 Y154
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 5)
+G0 X192 Y62
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X234 Y154
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 6)
+G0 X66 Y62
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X66 Y112
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 7)
+G0 X108 Y20
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X108 Y112
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 8)
+G0 X192 Y20
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X150 Y112
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 9)
+G0 X150 Y62
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X192 Y112
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(JETON 10)
+G0 X234 Y62
+G1 Z0 F150
+M3 S1000
+G4 P1
+G0 Z10
+G0 X234 Y112
+G1 Z0 F150
+M5
+G4 P1
+G0 Z10
+(FIN DU PROGRAMME)
+M5
+G0 X0 Y0
+M30
+```
+
+</details>
