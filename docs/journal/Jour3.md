@@ -43,7 +43,7 @@ Voir aussi la page [Fraisage avec Kiri:Moto]({{ '/conception/software/kiri-moto.
 
 ## Choix du sujet
 
-Après concertation, nous avons choisi de **ranger et déplacer des objets avec une ventouse**, car ce sujet exploite directement ce que la fraiseuse fait de mieux : se positionner avec précision en X, Y et Z. Il suffit de remplacer la fraise par une ventouse commandée en G-code pour lui confier une tâche utile, sans modifier la machine. Ce sujet nous semble réalisable et fait travailler les trois domaines du projet : un support imprimé en 3D, la commande électronique de l'aspiration et un programme Python qui génère le G-code.
+Après concertation, nous avons choisi de **ranger et déplacer des objets avec une ventouse**, car ce sujet exploite directement ce que la fraiseuse fait de mieux : se positionner avec précision en X, Y et Z. Il suffit de remplacer la fraise par une ventouse commandée en G-code pour lui confier une tâche utile, sans modifier la machine. Ce sujet nous semble réalisable et fait travailler les trois domaines du projet : un support imprimé en 3D, la commande électronique de l'aspiration et un programme G-code.
 
 ## Cahier des charges
 

@@ -20,7 +20,4 @@ Dix jetons numérotés de **30 mm de diamètre**, à surface lisse et plate pour
 
 Les jetons sont découpés à la découpeuse laser, comme le plateau.
 
-| Opération | Réglage |
-|-----------|---------|
-| Score | Puissance à 20 % |
-| Découpe | Paramètres non modifiés |
+|

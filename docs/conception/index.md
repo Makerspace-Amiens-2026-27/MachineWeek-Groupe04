@@ -15,4 +15,4 @@ Cette section regroupe tout ce qui décrit **la machine et son fonctionnement** 
 | [Électronique](electronique/) | Câblage des axes, commande de la pompe |
 | [Firmware](firmware/) | Version GRBL et réglages |
 | [Mécanique](mecanique/) | Axes, transmission, points d'attention |
-| [Software](software/) | Programme Python, Kiri:Moto, G-code |
+| [Software](software/) |  Kiri:Moto, G-code |

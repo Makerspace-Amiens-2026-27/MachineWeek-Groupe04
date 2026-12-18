@@ -15,4 +15,5 @@ La VEVOR 3018 est un portique à **trois axes** (X, Y, Z) entraînés chacun par
 | Plateau à grilles | Positionner les grilles de départ et d'arrivée et loger les jetons | [Étape 1]({{ '/fabrication/etape-1.html' | relative_url }}) |
 | Support de pompe et de ventouse | Fixer l'outil sur l'axe Z | [Étape 2]({{ '/fabrication/etape-2.html' | relative_url }}) |
 | Jetons | Les 10 pièces à déplacer | [Étape 3]({{ '/fabrication/etape-3.html' | relative_url }}) |
+| G-code et tests | controler la machine et tester notre projet | [Étape 4]({{ '/fabrication/etape-4.html' | relative_url }}) |
 

@@ -72,3 +72,11 @@ La version 2 du plateau reprend la version 1, avec des **rainures de 2 mm entre 
 | Jetons | Paramètres non modifiés | 20 % de puissance | |
 
 Détail dans le [guide de fabrication]({{ '/fabrication/etape-1.html' | relative_url }}).
+
+## Tests 
+
+Lors de nos tests nous avons du corriger la force d'aspiration de la ventouse car elle n'arriver pas à prendre tous les jetons.
+Après cela nous avons vérifiés tous les critères du cahier des charges.
+
+
+Détail dans le [guide de fabrication]({{ '/fabrication/etape-4.html' | relative_url }}).

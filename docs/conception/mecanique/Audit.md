@@ -21,7 +21,6 @@ nav_order: 1
 - Mouvement transmis par une vis, avec un moteur par axe (3 moteurs au total)
 - Aucun jeu mécanique constaté
 
-<video src="{{ '/assets/videos/test-ventouse-720p.mp4' | relative_url }}" controls title="Test de la machine" style="width: 100%; max-width: 400px;"></video>
 
 ## Points d'attention
 
