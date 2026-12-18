@@ -27,8 +27,6 @@ Nous avons réalisé **plusieurs essais**, car l'aspiration de la ventouse n'ét
 | La tâche dure 10 minutes au maximum | Chronomètre, du premier mouvement au retour au point de départ | 4min 14 |
 | La machine s'arrête et revient à son point de départ | On regarde la position finale de la machine |✅ |
 
-
-
 ## Analyse
 
 **Le problème principal que l'on a rencontré l'aspiration.** La ventouse aspire, mais l'aspiration n'est pas assez forte ou pas assez régulière pour tenir un jeton pendant tout le déplacement. C'est ce qui nous a obligés à refaire plusieurs essais.
