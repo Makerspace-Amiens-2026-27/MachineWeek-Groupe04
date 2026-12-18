@@ -2,26 +2,27 @@
 layout: default
 title: Audit
 parent: Firmware
-nav_order: 3
+grand_parent: Conception
+nav_order: 1
 ---
 
-## Firmware / Réglages
+# Audit firmware
 
-### Version
+## Version
 
 - Firmware : **GRBL 1.1h** (build du 25/08/2019)
 - Options : `VS,15,128`
 
-### Paramètres des axes
+## Paramètres des axes
 
 | Paramètre | X | Y | Z |
 |-----------|---|---|---|
-| Résolution (`$100`-`$102`) | 800 pas/mm | 800 pas/mm | 800 pas/mm |
-| Vitesse max (`$110`-`$112`) | 1200 mm/min | 1200 mm/min | 1000 mm/min |
-| Accélération (`$120`-`$122`) | 50 mm/s² | 50 mm/s² | 20 mm/s² |
-| Course max (`$130`-`$132`) | 200 mm | 200 mm | 100 mm |
+| Résolution (`$100` à `$102`) | 800 pas/mm | 800 pas/mm | 800 pas/mm |
+| Vitesse max (`$110` à `$112`) | 1200 mm/min | 1200 mm/min | 1000 mm/min |
+| Accélération (`$120` à `$122`) | 50 mm/s² | 50 mm/s² | 20 mm/s² |
+| Course max (`$130` à `$132`) | 200 mm | 200 mm | 100 mm |
 
-### Sécurité et prise d'origine
+## Sécurité et prise d'origine
 
 | Paramètre | Valeur | Signification |
 |-----------|--------|---------------|
@@ -31,7 +32,7 @@ nav_order: 3
 | `$23` Sens de la prise d'origine | 0 | Sens par défaut sur tous les axes |
 | `$27` Dégagement après prise d'origine | 1 mm | |
 
-### Broche et mode
+## Broche et mode
 
 | Paramètre | Valeur | Signification |
 |-----------|--------|---------------|
@@ -40,7 +41,12 @@ nav_order: 3
 | `$32` Mode laser | 0 | Mode fraiseuse (1 = mode laser) |
 | `$13` Unités du rapport | 0 | Millimètres (1 = pouces) |
 
-> ⚠️ Sans limites logicielles, matérielles ni prise d'origine, la machine ne connaît pas ses fins de course. Cela s'ajoute à l'absence de butées mécaniques (voir section Mécanique).
+## Points d'attention
+
+{: .warning }
+Sans limites logicielles, matérielles ni prise d'origine, la machine ne connaît pas ses fins de course. Cela s'ajoute à l'absence de butées mécaniques (voir l'[audit mécanique]({{ '/conception/mecanique/audit.html' | relative_url }})).
+
+Les valeurs de course `$130` à `$132` (200 × 200 × 100 mm) sont supérieures à la course mesurée sur la machine (3,5 cm en Z). Elles ne bloquent rien tant que les limites logicielles sont désactivées.
 
 <details>
 <summary>Sortie brute des commandes <code>$I</code> et <code>$$</code></summary>

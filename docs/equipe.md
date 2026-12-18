@@ -1,11 +1,13 @@
 ---
 layout: default
-nav_order: 2
 title: Équipe et rôles
+nav_order: 3
+permalink: /equipe/
 ---
 
+# Équipe et rôles
 
-## Membres
+Chaque domaine du projet a un **responsable** et un **backup** qui peut le remplacer.
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
@@ -14,4 +16,3 @@ title: Équipe et rôles
 | Logiciel / firmware | Ethan | Léandre | Code embarqué, tests logiciels |
 | Coordination documentation | Léandre | Louis | Cohérence du site, structure, relecture finale |
 | Coordination / planning | Arthur | Victorien | Suivi des délais, animation des réunions |
-

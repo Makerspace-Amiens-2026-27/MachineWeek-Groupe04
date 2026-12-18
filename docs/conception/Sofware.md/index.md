@@ -2,13 +2,14 @@
 layout: default
 title: Software
 parent: Conception
-nav_order: 1
+nav_order: 5
 has_children: true
 ---
 
-# Mécanique
+# Software
 
-> Voir [Documenter un système mécanique](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/documenter-systeme-mecanique/).
-> Décrivez l'assemblage général : principales pièces, procédés de fabrication
-> (impression 3D, découpe laser…)
 
+| Logiciel | Rôle |
+|----------|------|
+| **Kiri:Moto** | Prépare le G-code du fraisage de la pièce en mousse à partir d'un fichier STL |
+| **Universal G-Code Sender** | Envoie le G-code à la machine par USB |
